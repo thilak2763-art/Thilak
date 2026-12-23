@@ -1,0 +1,1 @@
+Add name.png (your name as an image). It replaces the text name automatically.

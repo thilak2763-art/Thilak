@@ -1,0 +1,1 @@
+logo.png is the Trexark logo. To change it, replace the file and keep the name logo.png.
