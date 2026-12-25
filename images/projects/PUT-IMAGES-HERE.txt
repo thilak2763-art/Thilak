@@ -1,1 +1,5 @@
-Add: jfiresafetysystem.jpg, mishlei-pools-energy.jpg, trexark-website.jpg, fashion-one.jpg, fashion-two.jpg (1600x1000 recommended).
+Replace any picture with your own, keeping the same name (1600 x 1000):
+1 jfiresafetysystem.jpg
+2 seema.jpg
+3 saree-working-women.jpg
+4 mishlei-pools-energy.jpg
