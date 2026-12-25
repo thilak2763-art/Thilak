@@ -5,3 +5,5 @@ TREXARK WEBSITE - HOW TO USE
 4. Swap media by dropping files into images/ folders with the SAME names (see PUT-IMAGES-HERE.txt in each folder). Project pictures go in images/projects/.
 5. After launch: add the domain to Google Search Console and submit sitemap.xml, create your Google Business Profile, and test the site on a phone and a laptop.
 Fonts (Poppins and Red Hat Display) are included in fonts/ and need no internet.
+
+CHAT BUTTON: js/chat.js asks for name, service and message, then opens WhatsApp. Change NUM at the top to use another number.

@@ -99,7 +99,7 @@ Q: What AEO and GEO work is done on each project?
 A: Each site gets structured data, answer-ready FAQ content, clean titles and descriptions, and consistent local business details so Google, voice assistants and AI tools can understand and quote the business.
 
 Q: Can Trexark build an e-commerce website?
-A: Yes. Two e-commerce project spaces are reserved on this page. Trexark can build an online shop with a product catalogue and enquiry or checkout flow tailored to your business.
+A: Yes. Trexark can build an online shop with a product catalogue and enquiry or checkout flow tailored to your business.
 
 Q: Can I see the live projects?
 A: Yes. The J Fire Safety System and Mishlei Pools and Energy cards link to their live websites.
@@ -119,3 +119,5 @@ A: Yes. Trexark works remotely, so meetings are held on video calls or WhatsApp 
 Q: Where is Trexark based?
 A: Trexark is based in Bengaluru, Karnataka, India, and serves businesses worldwide, with a special focus on Coimbatore, Tamil Nadu and Bengaluru.
 
+Q: Which online stores has Trexark designed?
+A: Trexark designed Seema, an online store for sarees, lehengas, kurtas, blouses and jewellery, and an online store of premium sarees and blouses for working women under the Thugil line.
