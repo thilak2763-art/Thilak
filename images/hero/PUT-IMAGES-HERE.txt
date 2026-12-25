@@ -1,3 +1,1 @@
-trex.webp is the home page picture (transparent background).
-thilak.jpg is your portrait on the About page.
-Replace either with your own file, same name.
+trex.webp is the home page picture (transparent background). Replace it with your own file, same name.
