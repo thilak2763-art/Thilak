@@ -171,3 +171,25 @@ nav{top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0));left:50%;transfor
 :root[data-theme=dark] .photo img{mix-blend-mode:normal!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .photo img{mix-blend-mode:normal!important}}
 .photo2 img{object-fit:cover;object-position:32% top;filter:grayscale(1)}
+
+/* ===== T-rex hero ===== */
+.photo{aspect-ratio:auto;display:block;height:auto;width:min(58vw,105vh);right:0}
+.photo img,:root[data-theme=dark] .photo img{display:block;width:100%;height:auto;object-fit:contain;filter:none;mix-blend-mode:normal!important}
+.hb{position:absolute;left:calc(6vw + var(--nw));top:62%;z-index:4}
+@media (max-width:860px){
+.hero{display:flex;flex-direction:column;padding-bottom:0}
+.hero .mark,.hero .sub,.hero .hb,.hero .photo{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none}
+.hero .mark{order:1;margin-top:clamp(28px,6vh,64px);font-size:min(23vw,9rem)}
+.hero .sub{order:2;margin-top:26px;max-width:36ch}
+.hero .hb{order:3;margin-top:22px;align-self:flex-start}
+.hero .photo{order:4;margin:auto -6vw 0;padding-top:24px;width:auto;height:auto;align-self:stretch;overflow:hidden}
+.hero .photo img{width:min(112vw,760px);max-width:none;margin-left:auto;margin-right:-4vw}
+.hero .band{top:auto;bottom:0;height:min(62vw,420px)}
+.hero .go,.hero .n001{display:none}
+}
+@media (min-width:861px){
+.photo{width:min(52vw,96vh)}
+.mark{font-size:clamp(4.5rem,11.5vw,12rem);top:38%}
+.hb{top:calc(38% + clamp(4.5rem,11.5vw,12rem) + 10px)}
+.n001{font-size:clamp(3rem,min(7vw,13vh),6rem);bottom:28px}
+}
